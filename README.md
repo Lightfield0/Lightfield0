@@ -13,10 +13,10 @@ I work across product, engineering and entrepreneurship. My work ranges from con
 
 | Company | Role | What we're building |
 | :--- | :--- | :--- |
-| **[Vectorium Technology](https://www.vectoriumtech.com)** | Founder | Software studio working across AI, web, mobile and backend engineering in Türkiye and the UK. |
+| **[Vectorium Technology](https://www.vectoriumtech.com)** | Co-Founder | Software studio working across AI, web, mobile and backend engineering in Türkiye and the UK. |
 | **[ParaRota](https://pararota.com)** | Co-Founder | Personal finance software, live on the [App Store](https://apps.apple.com/tr/app/id6780253729) and Google Play. |
 | **Assist XI** | Co-Founder | AI and computer vision for football match analysis. |
-| **[EventFlow](https://eventflow.com.tr)** | Founder | Event and venue booking platform. |
+| **[EventFlow](https://eventflow.com.tr)** | Co-Founder | Event and venue booking platform. |
 
 ### 02 / Engineering work
 
